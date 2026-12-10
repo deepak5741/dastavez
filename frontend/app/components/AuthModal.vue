@@ -69,7 +69,7 @@ async function submit() {
       <p class="err" role="alert">{{ error }}</p>
       <div class="modal-actions">
         <button type="button" class="btn" @click="close">{{ t("guest") }}</button>
-        <button class="btn primary" type="submit" :disabled="busy">
+        <button class="btn primary" :class="{ 'login-submit': mode === 'login' }" type="submit" :disabled="busy">
           {{ mode === "signup" ? t("signup") : t("login") }}
         </button>
       </div>
